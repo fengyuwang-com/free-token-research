@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:40:13.508Z",
+  "generatedAt": "2026-12-04T22:07:04.699Z",
   "hubSources": [
     {
       "source": "ai-welfare-hub",
@@ -67,12 +67,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 936,
+      "latencyMs": 723,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:18.639Z"
+      "checkedAt": "2026-12-04T20:52:58.077Z"
     },
     {
       "id": "panda-api",
@@ -138,7 +138,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 257,
+      "latencyMs": 307,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [
@@ -151,7 +151,7 @@
           "online": false
         }
       ],
-      "checkedAt": "2026-12-04T07:57:24.282Z"
+      "checkedAt": "2026-12-04T20:53:04.196Z"
     },
     {
       "id": "grox",
@@ -209,7 +209,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1502,
+      "latencyMs": 2196,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
@@ -217,7 +217,7 @@
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:19.225Z"
+      "checkedAt": "2026-12-04T20:52:59.721Z"
     },
     {
       "id": "anyrouter",
@@ -233,12 +233,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 142,
+      "latencyMs": 207,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:24.302Z"
+      "checkedAt": "2026-12-04T20:53:04.785Z"
     },
     {
       "id": "docode",
@@ -255,7 +255,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1661,
+      "latencyMs": 1741,
       "registerOpen": true,
       "checkinEnabled": false,
       "loginMethods": [
@@ -267,7 +267,7 @@
           "online": true
         }
       ],
-      "checkedAt": "2026-12-04T07:57:19.473Z"
+      "checkedAt": "2026-12-04T20:52:59.275Z"
     },
     {
       "id": "juziai",
@@ -307,14 +307,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2718,
+      "latencyMs": 2529,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:20.591Z"
+      "checkedAt": "2026-12-04T20:53:00.035Z"
     },
     {
       "id": "bohe",
@@ -445,12 +445,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1626,
+      "latencyMs": 2086,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:19.337Z"
+      "checkedAt": "2026-12-04T20:52:59.450Z"
     },
     {
       "id": "budsin",
@@ -490,12 +490,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2403,
+      "latencyMs": 2516,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:20.115Z"
+      "checkedAt": "2026-12-04T20:52:59.881Z"
     },
     {
       "id": "long-ai",
@@ -520,6 +520,27 @@
       ],
       "mirrors": [],
       "checkedAt": "2026-12-03T19:13:10.238Z"
+    },
+    {
+      "id": "mirasim",
+      "name": "Mirasim",
+      "homeUrl": "https://mirasim.ai",
+      "signupUrl": "https://mirasim.ai/r/a-yajgc4p8",
+      "signup": 5,
+      "invite": 10,
+      "checkin": null,
+      "unit": "$",
+      "recommended": false,
+      "sources": [
+        "ai-coding-welfare"
+      ],
+      "online": true,
+      "latencyMs": 894,
+      "registerOpen": null,
+      "checkinEnabled": null,
+      "loginMethods": [],
+      "mirrors": [],
+      "checkedAt": "2026-12-04T20:52:58.252Z"
     },
     {
       "id": "dabaifan",
@@ -602,12 +623,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2786,
+      "latencyMs": 3058,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:20.499Z"
+      "checkedAt": "2026-12-04T20:53:00.425Z"
     },
     {
       "id": "seekai",
@@ -1393,14 +1414,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1620,
+      "latencyMs": 2140,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:19.405Z"
+      "checkedAt": "2026-12-04T20:52:59.639Z"
     },
     {
       "id": "claudeagent",
@@ -1416,14 +1437,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2704,
+      "latencyMs": 2555,
       "registerOpen": true,
       "checkinEnabled": false,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-04T07:57:20.419Z"
+      "checkedAt": "2026-12-04T20:52:59.923Z"
     },
     {
       "id": "conduit",
@@ -1654,20 +1675,6 @@
       ]
     },
     {
-      "id": "mirasim",
-      "name": "Mirasim",
-      "homeUrl": "https://mirasim.ai",
-      "signupUrl": "https://mirasim.ai/r/go-kx9cd5",
-      "signup": null,
-      "invite": null,
-      "checkin": null,
-      "unit": "$",
-      "recommended": false,
-      "sources": [
-        "ai-coding-welfare"
-      ]
-    },
-    {
       "id": "rawchat",
       "name": "RawChat 公益站",
       "homeUrl": "https://new.sharedchat.cc/list/",
@@ -1803,6 +1810,6 @@
   ],
   "stats": {
     "total": 77,
-    "online": 61
+    "online": 62
   }
 }
