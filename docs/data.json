@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:39:30.657Z",
+  "generatedAt": "2026-12-18T19:10:45.217Z",
   "hubSources": [
     {
       "source": "ai-welfare-hub",
@@ -25,12 +25,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 727,
+      "latencyMs": 1927,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.017Z"
+      "checkedAt": "2026-12-18T12:49:52.708Z"
     },
     {
       "id": "supxh",
@@ -67,12 +67,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 909,
+      "latencyMs": 1904,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.195Z"
+      "checkedAt": "2026-12-18T12:49:52.678Z"
     },
     {
       "id": "panda-api",
@@ -138,7 +138,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 268,
+      "latencyMs": 303,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [
@@ -151,7 +151,7 @@
           "online": false
         }
       ],
-      "checkedAt": "2026-12-18T05:27:06.202Z"
+      "checkedAt": "2026-12-18T12:49:59.000Z"
     },
     {
       "id": "grox",
@@ -209,7 +209,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 716,
+      "latencyMs": 2157,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
@@ -217,7 +217,7 @@
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.006Z"
+      "checkedAt": "2026-12-18T12:49:52.937Z"
     },
     {
       "id": "happycode",
@@ -233,7 +233,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1625,
+      "latencyMs": 3381,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
@@ -241,7 +241,7 @@
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.943Z"
+      "checkedAt": "2026-12-18T12:49:54.346Z"
     },
     {
       "id": "anyrouter",
@@ -257,12 +257,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 149,
+      "latencyMs": 199,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:06.043Z"
+      "checkedAt": "2026-12-18T12:49:59.426Z"
     },
     {
       "id": "docode",
@@ -279,7 +279,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 534,
+      "latencyMs": 1876,
       "registerOpen": true,
       "checkinEnabled": false,
       "loginMethods": [
@@ -291,7 +291,7 @@
           "online": true
         }
       ],
-      "checkedAt": "2026-12-18T05:26:59.767Z"
+      "checkedAt": "2026-12-18T12:49:52.614Z"
     },
     {
       "id": "juziai",
@@ -332,14 +332,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 432,
+      "latencyMs": 1763,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:26:59.760Z"
+      "checkedAt": "2026-12-18T12:49:52.623Z"
     },
     {
       "id": "penguin",
@@ -355,12 +355,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 915,
+      "latencyMs": 2289,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.204Z"
+      "checkedAt": "2026-12-18T12:49:53.067Z"
     },
     {
       "id": "wanjiadenghuo",
@@ -376,14 +376,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2038,
+      "latencyMs": 3905,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.395Z"
+      "checkedAt": "2026-12-18T12:49:54.847Z"
     },
     {
       "id": "bohe",
@@ -514,12 +514,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1791,
+      "latencyMs": 3308,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.087Z"
+      "checkedAt": "2026-12-18T12:49:54.097Z"
     },
     {
       "id": "codex-relay",
@@ -535,12 +535,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2120,
+      "latencyMs": 3543,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.417Z"
+      "checkedAt": "2026-12-18T12:49:54.333Z"
     },
     {
       "id": "long-ai",
@@ -580,12 +580,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2116,
+      "latencyMs": 4059,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.410Z"
+      "checkedAt": "2026-12-18T12:49:54.844Z"
     },
     {
       "id": "novai",
@@ -648,12 +648,12 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2455,
+      "latencyMs": 4307,
       "registerOpen": null,
       "checkinEnabled": null,
       "loginMethods": [],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.753Z"
+      "checkedAt": "2026-12-18T12:49:55.099Z"
     },
     {
       "id": "vsllm",
@@ -1435,7 +1435,7 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 433,
+      "latencyMs": 1669,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
@@ -1443,7 +1443,7 @@
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:26:59.839Z"
+      "checkedAt": "2026-12-18T12:49:52.659Z"
     },
     {
       "id": "omniai",
@@ -1459,14 +1459,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 522,
+      "latencyMs": 1834,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:26:59.868Z"
+      "checkedAt": "2026-12-18T12:49:53.474Z"
     },
     {
       "id": "jarvis",
@@ -1482,14 +1482,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 575,
+      "latencyMs": 1696,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:26:59.867Z"
+      "checkedAt": "2026-12-18T12:49:52.476Z"
     },
     {
       "id": "openminds",
@@ -1505,14 +1505,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 1007,
+      "latencyMs": 1862,
       "registerOpen": true,
       "checkinEnabled": null,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:00.310Z"
+      "checkedAt": "2026-12-18T12:49:52.649Z"
     },
     {
       "id": "claudeagent",
@@ -1528,14 +1528,14 @@
         "ai-coding-welfare"
       ],
       "online": true,
-      "latencyMs": 2057,
+      "latencyMs": 4167,
       "registerOpen": true,
       "checkinEnabled": false,
       "loginMethods": [
         "账号密码"
       ],
       "mirrors": [],
-      "checkedAt": "2026-12-18T05:27:01.357Z"
+      "checkedAt": "2026-12-18T12:49:54.962Z"
     },
     {
       "id": "conduit",
